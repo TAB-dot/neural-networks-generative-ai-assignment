@@ -1,0 +1,14 @@
+I learned that data augmentation can improve how well a neural network generalizes to new data. 
+Instead of memorizing only the original training images, the model learns from slightly modified versions of the data, such as rotated, shifted, or zoomed images. 
+This makes the model more robust. 
+If generative AI were used to create synthetic images, the effect could be even stronger because the model could learn from completely new examples rather than only transformed versions of existing ones.
+
+One challenge I encountered in building and training the model was choosing the right model complexity.
+If the model is too simple, it may not learn enough patterns from the data. 
+If it is too complex, it may overfit and perform poorly on new data. 
+I also found it challenging to understand hyperparameters such as batch size, number of epochs, dropout, and learning rate, since these factors can greatly affect performance.
+
+These techniques are useful in many real-world applications. 
+For example, in autonomous driving, data augmentation can simulate difficult conditions such as rain, glare, shadows, or small shifts in camera angle. 
+This helps the model become more reliable in real driving situations. 
+In healthcare, augmentation and generative AI could also be useful when limited medical imaging data is available, helping improve training while preserving model performance.
